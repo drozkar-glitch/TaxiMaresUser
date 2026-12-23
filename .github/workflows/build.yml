@@ -385,7 +385,7 @@ jobs:
 
   build-ios:
     name: iOS Release (.ipa & TestFlight)
-    runs-on: macos-latest
+    runs-on: xcode-27
     if: false
     steps:
       - name: Checkout repository
